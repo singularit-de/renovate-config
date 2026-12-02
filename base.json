@@ -10,5 +10,6 @@
   "pip_requirements": {
     "fileMatch": ["(^|/)requirements(/.*)?(-.*)?.txt$"]
   },
-  "assigneesFromCodeOwners": true
+  "assigneesFromCodeOwners": true,
+  "assigneesSampleSize": 1
 }
